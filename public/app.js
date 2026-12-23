@@ -32,7 +32,7 @@ function renderExpenses() {
 
     const leftDiv = document.createElement('div');
     const titleSpan = document.createElement('strong');
-    titleSpan.textContent = item.title; // textContent prevents XSS
+    titleSpan.textContent = item.title;
 
     const badge = document.createElement('span');
     badge.className = 'badge';
